@@ -1,3 +1,3 @@
 # LWM2M 1.1
 
-WIP
+WIP.

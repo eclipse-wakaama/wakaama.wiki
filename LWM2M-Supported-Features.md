@@ -15,6 +15,9 @@ Heavily inspired by work done in sister project [Leshan](https://github.com/ecli
 | De-register | :green_heart: | :green_heart: | :no_entry: | :no_entry: |
 
 
+_Notes (will be removed/rewritten):_
+
+_- There is a discussion ongoing about having a Server Demo in a similar way to Leshan._
 
 
 # LWM2M 1.1

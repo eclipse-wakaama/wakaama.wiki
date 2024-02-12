@@ -1,4 +1,9 @@
-Heavily inspired by work done in sister project [Leshan](https://github.com/eclipse/leshan/wiki/LWM2M-Supported-feature) this page aims to summarize the supported features of Wakaama. Join the discussion in [this thread](https://github.com/eclipse/wakaama/issues/491) on how to best accomplish this task.
+> [!WARNING]  
+> This Wiki is not maintained actively. On (future) documentation of Wakaama see:
+> [ How should we document Wakaama #732](https://github.com/eclipse/wakaama/issues/732)
+
+Heavily inspired by work done in sister project [Leshan](https://github.com/eclipse/leshan/wiki/LWM2M-Supported-feature) this page aims to 
+summarize the supported features of Wakaama. Join the discussion in [this thread](https://github.com/eclipse/wakaama/issues/491) on how to best accomplish this task.
 
 **Note that this work is in an early stage**. 
 
